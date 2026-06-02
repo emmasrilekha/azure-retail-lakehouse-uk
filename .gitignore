@@ -1,0 +1,16 @@
+# Secrets
+*.env
+secrets.py
+load_source_data.py
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Databricks
+.databricks/
+
+# OS
+.DS_Store
+Thumbs.db
